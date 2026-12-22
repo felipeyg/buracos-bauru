@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Buracos de Bauru</title>
+  <meta name="description" content="Mapa colaborativo dos buracos nas ruas de Bauru: veja, cadastre e avise quando forem consertados.">
+  <meta name="theme-color" content="#20242b">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="icon" href="./icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+</head>
+<body>
+  <header>
+    <h1>Buracos de Bauru</h1>
+    <nav>
+      <button id="requests-button" hidden></button>
+      <button id="stats-button">Painel</button>
+      <button id="account-button">Entrar</button>
+    </nav>
+  </header>
+  <p id="demo-banner" hidden>Demonstração: os buracos são inventados e o que você fizer fica só neste aparelho.</p>
+  <main>
+    <div id="map"></div>
+    <div id="crosshair" hidden aria-hidden="true"></div>
+    <div id="filter" role="group" aria-label="Quais buracos mostrar">
+      <button data-filter="open" aria-pressed="true">Abertos</button>
+      <button data-filter="fixed" aria-pressed="false">Consertados</button>
+    </div>
+    <button id="add-button" class="primary">+ Adicionar buraco</button>
+    <div id="picker" hidden>
+      <p>Mova o mapa até a mira ficar em cima do buraco.</p>
+      <div class="row">
+        <button id="pick-cancel">Cancelar</button>
+        <button id="pick-confirm" class="primary">Confirmar local</button>
+      </div>
+    </div>
+    <aside id="sheet" hidden tabindex="-1" role="region" aria-label="Detalhes"></aside>
+    <p id="toast" role="status" hidden></p>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

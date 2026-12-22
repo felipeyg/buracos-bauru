@@ -1,0 +1,33 @@
+{
+  "name": "buracos-bauru",
+  "version": "0.1.0",
+  "description": "Mapa colaborativo dos buracos nas ruas de Bauru",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/felipeyg/buracos-bauru.git"
+  },
+  "bugs": {
+    "url": "https://github.com/felipeyg/buracos-bauru/issues"
+  },
+  "homepage": "https://github.com/felipeyg/buracos-bauru#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.121.0",
+    "maplibre-gl": "^6.23.1"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/geojson": "^7946.0.16",
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vitest": "^5.1.2"
+  },
+  "private": true,
+  "type": "module"
+}
